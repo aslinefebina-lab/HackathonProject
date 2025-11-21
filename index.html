@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduAdaptAI - Adaptive Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <!-- Logo -->
+    <img src="eduadapt  ai_logo.png" alt="Logo" class="logo">
+
+    <!-- Website Title -->
+    <h1>EduAdaptAI</h1>
+
+    <!-- Short Description -->
+    <p>Adaptive 30-day curriculum + Chatbot + MCQ Quiz</p>
+</header>
+
+
+<main>
+    <section id="curriculumSection">
+        <h2>Generate 30-Day Curriculum</h2>
+        <form id="quizForm">
+            <label for="subject">Subject:</label>
+            <select id="subject" required>
+                <option value="calculus">Calculus</option>
+                <option value="thermodynamics">Thermodynamics</option>
+            </select>
+
+            <label for="score">Knowledge Score (1-10):</label>
+            <input type="number" id="score" min="1" max="10" required>
+
+            <label for="style">Learning Style:</label>
+            <select id="style" required>
+                <option value="Visual">Visual</option>
+                <option value="Reading">Reading/Writing</option>
+                <option value="Kinesthetic">Kinesthetic</option>
+            </select>
+
+            <button type="submit">Generate Curriculum</button>
+        </form>
+        <div id="planContainer"></div>
+    </section>
+
+    <section id="chatbotSection">
+        <h2>Chatbot</h2>
+        <div id="chatBox"></div>
+        <div class="chatInput">
+            <input type="text" id="userMsg" placeholder="Ask anything about Calculus/Thermodynamics...">
+            <button id="sendBtn">Send</button>
+        </div>
+    </section>
+
+    <section id="mcqSection">
+        <h2>MCQ Quiz</h2>
+        <div id="quizContainer"></div>
+        <button id="submitQuiz">Submit Quiz</button>
+        <div id="result"></div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 EduAdaptAI</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
